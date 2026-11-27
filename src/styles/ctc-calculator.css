@@ -1,0 +1,326 @@
+/* CTC Calculator Specific Styles */
+
+/* Container and Layout */
+.page-header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 39px;
+  padding: 0 15px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--primary);
+  background: white;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.secondary-button:hover {
+  border-color: var(--primary);
+  background: #f0f4ff;
+}
+
+/* CTC Card Styles */
+.ctc-card {
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: var(--surface);
+  box-shadow: 0 3px 12px #1c294007;
+  margin-bottom: 20px;
+}
+
+.ctc-input-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: end;
+}
+
+.ctc-field label {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.ctc-input-wrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d6dbe5;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+.ctc-currency {
+  padding: 13px 15px;
+  background: #f8fafc;
+  border-right: 1px solid var(--border);
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ctc-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 13px 14px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #182230;
+}
+
+.ctc-monthly-preview {
+  background: #f0f4ff;
+  border: 1px solid #dce5ff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.ctc-monthly-preview span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.ctc-monthly-preview strong {
+  font-size: 22px;
+  color: var(--primary);
+}
+
+/* Summary Grid */
+.ctc-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.ctc-summary-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 18px;
+}
+
+.ctc-summary-card span {
+  font-size: 12px;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.ctc-summary-card strong {
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.ctc-summary-highlight {
+  background: #edf3ff;
+  border-color: #d5e1ff;
+}
+
+.ctc-summary-highlight strong {
+  color: var(--primary);
+}
+
+.ctc-summary-net {
+  background: #effaf4;
+  border-color: #ccebd8;
+}
+
+.ctc-summary-net strong {
+  color: #138a56;
+}
+
+/* Two Column Layout */
+.ctc-two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Section Heading */
+.ctc-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+.ctc-section-heading h2 {
+  font-size: 16px;
+  margin: 0;
+  color: #202a3b;
+  font-weight: 700;
+}
+
+.ctc-pill {
+  background: #eef2ff;
+  color: var(--primary);
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Table Styles */
+.ctc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ctc-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.ctc-table th {
+  text-align: left;
+  font-size: 12px;
+  color: var(--muted);
+  background: #f8fafc;
+  padding: 13px 15px;
+  font-weight: 700;
+}
+
+.ctc-table td {
+  padding: 14px 15px;
+  border-bottom: 1px solid #edf0f4;
+  font-size: 13px;
+  color: #576277;
+}
+
+.ctc-table td:last-child,
+.ctc-table th:last-child {
+  text-align: right;
+  font-weight: 650;
+}
+
+.ctc-total-row td {
+  background: #f8fafc;
+  font-weight: 750;
+  border-top: 1px solid var(--border);
+}
+
+.ctc-net-row td {
+  background: #effaf4;
+  color: #138a56;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+/* Input Grid for Employee Info */
+.ctc-input-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.ctc-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ctc-input-group label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ctc-input-group input {
+  padding: 11px 12px;
+  border: 1px solid #e5e9f0;
+  border-radius: 8px;
+  outline: 0;
+  color: #344054;
+  background: #fff;
+  font-size: 11px;
+}
+
+.ctc-input-group input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px #edf0ff;
+}
+
+/* Note Section */
+.ctc-note {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-top: 15px;
+  background: #f8fafc;
+  padding: 13px;
+  border-radius: 9px;
+}
+
+/* Responsive Styles */
+@media (max-width: 800px) {
+  .ctc-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ctc-two-column {
+    grid-template-columns: 1fr;
+  }
+  
+  .ctc-input-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .ctc-input-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .ctc-card {
+    padding: 17px 13px;
+  }
+  
+  .ctc-summary-grid {
+    gap: 9px;
+  }
+  
+  .ctc-summary-card {
+    padding: 13px;
+  }
+  
+  .ctc-summary-card strong {
+    font-size: 17px;
+  }
+  
+  .ctc-input-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Print Styles for Salary Slip */
+@media print {
+  .page-header-actions,
+  .ctc-input-section,
+  .ctc-input-grid {
+    display: none !important;
+  }
+  
+  .ctc-card,
+  .ctc-summary-card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  
+  .ctc-card {
+    border: 1px solid #ddd;
+  }
+}

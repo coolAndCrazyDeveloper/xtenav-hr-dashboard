@@ -1,0 +1,171 @@
+
+.last-working-day-editor {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  min-width: 155px;
+}
+
+.date-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #dce3ef;
+  border-radius: 8px;
+  background: #fff;
+  color: #64748b;
+}
+
+.date-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263653;
+  font: inherit;
+  font-size: 12px;
+}
+
+.save-date-button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #394fca;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.save-date-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.date-error,
+.date-success {
+  font-size: 11px;
+}
+
+.date-error {
+  color: #dc2626;
+}
+
+.date-success {
+  color: #15803d;
+}
+
+/* Addition & Deduction page */
+
+.addition-deduction-table {
+  min-width: 1250px;
+}
+
+.addition-deduction-table th:first-child {
+  min-width: 160px;
+}
+
+.addition-deduction-table th:not(:first-child) {
+  min-width: 145px;
+}
+
+.addition-deduction-cell {
+  min-width: 145px;
+  cursor: pointer;
+}
+
+.addition-cell-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #e5e9f0;
+  border-radius: 8px;
+}
+
+.addition-cell-editor textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #dce3ef;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 11px;
+  resize: vertical;
+}
+
+.addition-cell-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.addition-update-button,
+.addition-cancel-button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.addition-update-button {
+  background: #4361ee;
+  color: #fff;
+}
+
+.addition-update-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.addition-cancel-button {
+  background: #fff;
+  color: #536078;
+  border: 1px solid #e5e9f0;
+}
+
+.addition-cancel-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.addition-cell-value {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+}
+
+.addition-cell-value span {
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.addition-cell-value small {
+  font-size: 9px;
+  color: #8c96a8;
+}
+
+.addition-success-message {
+  background: #e4f8ef;
+  color: #15803d;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 11px;
+  margin-bottom: 14px;
+}
+
+.addition-error-message {
+  background: #ffeded;
+  color: #b54747;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 11px;
+  margin-bottom: 14px;
+}
+
+/* Responsive table styles */
